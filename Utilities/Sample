@@ -1,0 +1,126 @@
+
+let screeSize = UIScreen.main.bounds.size
+
+let height = screeSize.height
+
+let width = screeSize.width
+
+struct Sample {
+
+}
+
+print("A")
+DispatchQueue.main.async {
+print("B")
+DispatchQueue.main.async { print("C") }
+print("D")
+}
+print("E")
+
+A, E, B , D , C
+
+do {
+let model = try JSONDecoder().decode([Sample.Self], from: data)
+} catch {
+
+}
+
+func fetchData(comolpletion: @escaping(String) -> void) { [weak self] in
+     completion("Hello")
+}i
+
+didlaunch --When App is launched
+
+didRecive response  - background
+
+
+
+
+willPresent Notification. -- forground
+
+
+fetchData {  [weak self] response in 
+  print(response)
+}
+//CGSize
+
+NSLayoutContraints.activate ([
+    button.centerXAnchor.contraint(equalTo: view.centerXAnchor)
+    button.centerYAnchor.contraint(equalTo: view.centerYAnchor)
+])
+
+
+@testable import your_app
+final class SampelTest: XCTestcase {
+
+override func setup() {
+
+}
+
+override func tearDown() {
+
+}
+
+
+func testA() {
+
+}
+}
+
+
+class SubSample: SampleTest {
+
+} -- error
+
+
+
+
+
+
+"Given an unordered list of numbers, find every number where every number to
+its right is strictly less than it. The rightmost number is always included. (e.g., [16, 17,
+4, 3, 5, 2] returns [17, 5, 2])"
+
+func fincNumbers(_ nums: [Int]) -> Int {
+    var result: [Int] = []
+    var maxRight = Int.min
+
+
+    for num in stride(from: nums.count -1, through: 0, by: -1) {
+        if num > maxRight {
+            result.append(num)
+            maxRight = num
+        }
+    }
+
+
+
+
+
+    return result.revrse()
+    
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
